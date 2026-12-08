@@ -1,0 +1,23 @@
+# Secrets / tokens — nunca al repo
+tokens.json
+laliga_tokens.json
+fantasy_refresh_token.env
+.env
+.env.*
+!.env.example
+*.pem
+.pkce.json
+
+# Runtime
+__pycache__/
+*.pyc
+.skills/fantasy/config_validation.json
+skills/fantasy/config_validation.json
+skills/fantasy/whatsapp_log.jsonl
+skills/fantasy/wa_last.json
+validation-report.json
+
+# Local / OS
+.DS_Store
+.fantasy/
+.tmp/
